@@ -1,0 +1,10 @@
+<form th:action="@{/students/create-auth}" th:object="${auth}" method="post">
+
+    <label>Username</label>
+    <input type="text" th:field="*{username}" required />
+
+    <label>Password</label>
+    <input type="password" th:field="*{password}" required />
+
+    <button type="submit">Next</button>
+</form>
